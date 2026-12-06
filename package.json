@@ -1,0 +1,12 @@
+{
+  "name": "cosmic-cowboy",
+  "private": true,
+  "description": "Static showcase for Cosmic Cowboy homestead goods.",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.1",
+    "@playwright/test": "^1.57.0"
+  }
+}
