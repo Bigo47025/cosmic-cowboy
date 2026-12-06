@@ -6,6 +6,7 @@
 
 **A one-page showcase for a small Greater Cincinnati homestead-goods brand.**
 
+<a href="https://github.com/Bigo47025/cosmic-cowboy/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Bigo47025/cosmic-cowboy/actions/workflows/ci.yml/badge.svg"></a>
 <a href="https://bigo47025.github.io/cosmic-cowboy/"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-open-7c5cbf?style=for-the-badge&logo=githubpages&logoColor=white"></a>
 <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white">
@@ -63,10 +64,22 @@ cd cosmic-cowboy
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
+## Checks
+
+```sh
+npm ci
+npx playwright install chromium
+npm test
+```
+
+GitHub Actions runs the same tests on every push and pull request. Later work is listed in [ROADMAP.md](ROADMAP.md).
+
 ## Project structure
 
 ```text
 cosmic-cowboy/
+├── .github/workflows/
+│   └── ci.yml  # smoke tests on push and pull request
 ├── assets/
 │   ├── css/  # styles
 │   │   └── styles.css
@@ -77,9 +90,15 @@ cosmic-cowboy/
 ├── docs/
 │   ├── hero.png  # README hero image
 │   └── social-preview.png  # 1280×640 link preview image
+├── tests/
+│   └── smoke.spec.js
 ├── index.html  # the page (GitHub Pages serves it from the repo root)
 ├── LICENSE  # MIT
-└── README.md
+├── package.json
+├── package-lock.json
+├── playwright.config.js
+├── README.md
+└── ROADMAP.md
 ```
 
 ## License
